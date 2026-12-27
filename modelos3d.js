@@ -3,8 +3,8 @@
 window.Planta3D=(()=>{
 const T=THREE,V=(x,y,z)=>new T.Vector3(x,y,z),PI=Math.PI,rnd=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(7);
 const r=(a,b)=>a+(b-a)*rnd(),UP=V(0,1,0);
-const USADAS={'Aroeira-do-sertão':['entrecasca'],'Alecrim-pimenta':['folha'],'Cumaru':['casca','entrecasca'],'Babosa':['gel'],'Gengibre':['rizoma'],'Camomila':['flor'],'Chambá':['folha','ramo'],'Cajueiro':['casca','entrecasca'],'Erva-cidreira de arbusto':['folha','flor'],'Jucá (pau-ferro)':['fruto'],'Barbatimão':['entrecasca'],'Guaco':['folha']};
-const DIST={'Alecrim-pimenta':4.6,'Erva-cidreira de arbusto':4.8,'Chambá':5.2,'Camomila':4.6,'Babosa':5.4,'Gengibre':5.4,'Guaco':5.6};
+const USADAS={'Aroeira-do-sertão':['entrecasca'],'Alecrim-pimenta':['folha'],'Cumaru':['casca','entrecasca'],'Babosa':['gel'],'Gengibre':['rizoma'],'Camomila':['flor'],'Chambá':['folha','ramo'],'Hortelã-pimenta':['folha'],'Cajueiro':['casca','entrecasca'],'Erva-cidreira de arbusto':['folha','flor'],'Jucá (pau-ferro)':['fruto'],'Barbatimão':['entrecasca'],'Guaco':['folha']};
+const DIST={'Alecrim-pimenta':4.6,'Erva-cidreira de arbusto':4.8,'Chambá':5.2,'Hortelã-pimenta':5,'Camomila':4.6,'Babosa':5.4,'Gengibre':5.4,'Guaco':5.6};
 let G,lotes,vistas,ref;
 /* texturas desenhadas */
 function tela(w,h,f){const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=4;return t}
@@ -76,7 +76,7 @@ const CORTE={
 'Aroeira-do-sertão':()=>({alvo:V(-1.15,.1,0),dist:3.5,ang:-.25,el:.12,m:[],n:[[naCasca(RT,-1.05,.7),fora(-1.05)],[naCasca(RT*.86,.55,.2)],[naCasca(RT*1.02,-.95,-.25),fora(-.95)],[naCasca(RT*.68,-.2,-.6)]]}),
 'Cajueiro':TORA,'Barbatimão':()=>({alvo:V(-.35,.45,.1),dist:3.7,ang:-.15,el:.14,m:MARCAS.anel(V(-.2,.55,.23),V(1,.4,.2),.11),n:[[V(-.2,.55,.3)],[V(.35,.85,.32)],[naCasca(RT,.3,-.35)]]}),
 'Jucá (pau-ferro)':()=>({alvo:V(.75,.55,.4),dist:3,ang:.15,el:.12,m:[[.6,.45],[.95,.55],[1.25,.4]].flatMap(([x,z])=>MARCAS.anel(V(x,.8,z*.9),UP,.055)),n:[[V(.95,.8,.5)],[V(.99,.3,.45)],[V(1.3,1.24,.03)]]}),
-'Alecrim-pimenta':()=>FOLHA('',{r:.08,R:.035,l:.27,dist:1.25}),'Erva-cidreira de arbusto':()=>FOLHA('',{r:.1,R:.04,l:.4,dist:1.5}),'Guaco':()=>FOLHA('',{r:.12,R:.045,l:.42,dist:1.7}),
+'Alecrim-pimenta':()=>FOLHA('',{r:.08,R:.035,l:.27,dist:1.25}),'Erva-cidreira de arbusto':()=>FOLHA('',{r:.1,R:.04,l:.4,dist:1.5}),'Hortelã-pimenta':()=>FOLHA('',{r:.09,R:.035,l:.36,dist:1.5}),'Guaco':()=>FOLHA('',{r:.12,R:.045,l:.42,dist:1.7}),
 'Chambá':()=>{const h=ref.haste;return {alvo:h.p.clone().add(V(0,.1,0)),dist:3.3,ang:Math.atan2(h.p.x,h.p.z),el:.12,m:MARCAS.anel(h.p,h.d,.06),n:[[h.p],[h.x[0]],[h.x[1]]]}},
 'Camomila':()=>{const f=ref.flor,c=f.p.clone().addScaledVector(f.d,-.09);return {alvo:f.p.clone().add(V(0,-.12,0)),dist:1.8,ang:Math.atan2(f.p.x,f.p.z),el:-.05,m:MARCAS.anel(c,f.d,.04),n:[[c],[f.p.clone().add(V(0,.09,.05))],[f.x[0]]]}},
 'Babosa':()=>({alvo:V(-.05,-1,.75),dist:2.9,ang:.2,el:.62,m:MARCAS.anel(V(.3,-1.16,0),V(1,.42,0),.17),n:[[V(.3,-1.1,.12)],[V(.42,-1.06,1.2)],[V(.12,-1.15,1.47)],[V(-.5,-1.04,1.2)]]}),
@@ -111,6 +111,12 @@ const P={
  guarda('haste',c.getPointAt(.46),c.getTangentAt(.46),c.getPointAt(.75),c.getPointAt(.1));
   const t=c.getPointAt(1);for(let k=0;k<3;k++){const w=a+k*2.1,f=curva(t,t.clone().add(V(Math.cos(w)*.12,.25,Math.sin(w)*.12)),t.clone().add(V(Math.cos(w)*.25,.55,Math.sin(w)*.25)));tubo(f,.009,.005,v,'flor',10,5);for(let j=1;j<5;j++){const p=f.getPointAt(j/4.4),z=w+j*2,d=V(Math.cos(z),.1,Math.sin(z));if(j%2||k%2){for(const e of [-.6,0,.6])poe('p',base(p.clone().addScaledVector(d,.04),d.clone().add(V(-Math.sin(z)*e,-.25,Math.cos(z)*e)),UP));poe('q',base(p.clone().addScaledVector(d,.04),d.clone().add(V(0,.9,0)),d.clone().negate()),'#c58ae0')}else poe('q',base(p,d,UP,.7),'#7fa35a')}}}
  vista('Folhas e ramos',V(0,-.35,.2),2.6,'Folha estreita e comprida, em pares, de borda lisa. A receita usa folhas e ramos secos.',.4,1);vista('Flor',V(.1,.95,.3),1.4,'Pequena, lilás, com riscos brancos no lábio de baixo.')},
+'Hortelã-pimenta'(){const v=M('#7a4a52');lote('f',folha({l:.56,w:.25,forma:oval,dente:.13,nd:15,cai:.24,dobra:.14,nu:60}),verde('#3f7f3c','#b7d79a',8),'folha');lote('q',folha({l:.075,w:.05,forma:oval,cai:-.3,nu:6,nv:2}),M('#fff'),'flor');lote('p',folha({l:.075,w:.045,forma:obov,cai:.4,nu:6,nv:3}),M('#fff',{luz:.3}),'flor');
+ for(let s=0;s<6;s++){const a=s*1.05+.2,b=V(Math.cos(a),0,Math.sin(a)),H=r(1.7,2.3),c=curva(V(0,-1.4,0).addScaledVector(b,.1),V(0,-.5,0).addScaledVector(b,.3),V(0,-1.4+H,0).addScaledVector(b,.52));tubo(c,.03,.017,v,'ramo',30,4);
+  for(let i=1;i<9;i++){const p=c.getPointAt(i/9.6),w=i*PI/2+a;for(const e of [0,PI]){const d=V(Math.cos(w+e),.42,Math.sin(w+e)).normalize(),t=p.clone().addScaledVector(d,.09);tubo(curva(p,p.clone().lerp(t,.5),t),.009,.008,v,'folha',4,4);poe('f',base(t,d,UP,1.05-.075*i));if(i>2&&i<6)guarda('folha',p,d)}}
+  const t=c.getPointAt(1),g=c.getTangentAt(1),e=curva(t,t.clone().addScaledVector(g,.2),t.clone().addScaledVector(g,.42));tubo(e,.015,.008,v,'flor',8,4);
+  for(let k=0;k<11;k++){const q=e.getPointAt(k/11),R=.085*Math.sin(PI*(.2+.72*k/11));for(let j=0;j<10;j++){const w=j*PI/5+k*.31,d=V(Math.cos(w),.35,Math.sin(w)),x=q.clone().addScaledVector(d,R*.55);poe('q',base(x,d,UP,.6),'#9a6a86');if((j+k)%5)poe('p',base(q.clone().addScaledVector(d,R),d.clone().add(V(0,.2,0)),UP,1.25),['#d9bbe6','#cda6de','#e6d0ee'][j%3])}}}
+ vista('Folha',V(.12,.05,.4),1.7,'Em pares cruzados, com dentes na borda e cheiro forte de menta. É a parte da receita.',.4,1);vista('Haste',V(0,-.75,.25),1.4,'Arroxeada e com quatro lados.');vista('Flor',V(.15,1,.3),1.4,'Lilás, em espiga na ponta da haste.')},
 'Camomila'(){const v=M('#7fa34c');lote('p',folha({l:.21,w:.085,forma:t=>Math.min(1,t*4+.4)*Math.pow(Math.max(0,1-Math.pow(t,7)),.5),cai:.35,nu:10,nv:4}),M('#fff',{roughness:.6,luz:.35}),'flor');lote('d',new T.SphereGeometry(.014,7,6),M('#fff'),'flor');lote('n',new T.CylinderGeometry(.0035,.006,1,5),v,'folha');
  const fio=(a,b)=>{const d=b.clone().sub(a);poe('n',base(a.clone().addScaledVector(d,.5),d,V(.3,.2,1),V(1,d.length(),1)))};
  for(let s=0;s<9;s++){const a=s*2.4,R=.12+s*.075,H=r(1.7,2.5),b=V(Math.cos(a),0,Math.sin(a)),c=curva(V(0,-1.4,0),V(0,-.5,0).addScaledVector(b,R*.6),V(0,-1.4+H,0).addScaledVector(b,R*1.5));tubo(c,.02,.011,v,'ramo',26,6);
@@ -146,7 +152,7 @@ function estudio(R){const c=new T.Scene(),caixa=(cor,f,x,y,z,a,b,d)=>{const m=ne
  const s=new T.Mesh(new T.BoxGeometry(20,20,20),new T.MeshBasicMaterial({color:'#8f9a86',side:T.BackSide}));c.add(s);caixa('#ffffff',5,0,9.5,0,9,.2,9);caixa('#fff1d8',4,9.5,3,4,.2,7,6);caixa('#dfe9ff',2.2,-9.5,2,-3,.2,6,8);caixa('#6b5a40',.6,0,-9.6,0,18,.2,18);
  const g=new T.PMREMGenerator(R),t=g.fromScene(c,.04);g.dispose();limpa(c);return t}
 /* visor: camada=elemento sobre o canvas onde ficam os pontos; aoMudar(i) avisa a vista atual */
-const DE={folha:/Folha/,fruto:/Fruto|Caju/,castanha:/Caju/,flor:/^Flor|flor/,casca:/^Casca|Tronco|Entrecasca/,entrecasca:/^Entrecasca|^Casca/,gel:/Gel/,seiva:/Gel/,rizoma:/Rizoma/,raiz:/Rizoma/,ramo:/ramos|Cipó|Folha/};
+const DE={folha:/Folha/,fruto:/Fruto|Caju/,castanha:/Caju/,flor:/^Flor|flor/,casca:/^Casca|Tronco|Entrecasca/,entrecasca:/^Entrecasca|^Casca/,gel:/Gel/,seiva:/Gel/,rizoma:/Rizoma/,raiz:/Rizoma/,ramo:/ramos|Cipó|Haste|Folha/};
 const SECA={folha:'#b59a5c',flor:'#c9a766',ramo:'#9c8157',fruto:'#6f5a44',rizoma:'#c2a071',casca:'#a08a72',entrecasca:'#a5785c'};
 function abre(cv,nome,aoMudar,camada,comCorte){
  const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;R.shadowMap.needsUpdate=true;

@@ -1,7 +1,7 @@
 {
  "conferido": "2026-12-27",
- "links_ok": 16,
- "links": 60,
+ "links_ok": 17,
+ "links": 63,
  "nao_verificados": [
   "acervodigital.ufpr.br",
   "anais.eneds.org.br",
@@ -28,6 +28,7 @@
   "www.earthclinic.com",
   "www.gardeningknowhow.com",
   "www.minnesotawildflowers.info",
+  "www.monash.edu",
   "www.mskcc.org",
   "www.ncbi.nlm.nih.gov",
   "www.nccih.nih.gov",
@@ -222,6 +223,36 @@
    ]
   },
   {
+   "nome": "Hortelã-pimenta",
+   "especie": "Mentha × piperita",
+   "gbif": 8707933,
+   "aceito": "Mentha piperita",
+   "situacao": "ACCEPTED",
+   "total": 377,
+   "estados": [
+    [
+     "SC",
+     17
+    ],
+    [
+     "SP",
+     14
+    ],
+    [
+     "BA",
+     14
+    ],
+    [
+     "PR",
+     10
+    ],
+    [
+     "DF",
+     9
+    ]
+   ]
+  },
+  {
    "nome": "Chambá",
    "especie": "Justicia pectoralis",
    "gbif": 3173087,
@@ -402,5 +433,5 @@
    ]
   }
  ],
- "fotos": 32
+ "fotos": 35
 }

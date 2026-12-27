@@ -299,3 +299,5 @@ const VIVAS={
   }
  ]
 };
+FOTOS["Hortelã-pimenta"]={"src": "fotos/hortela-pimenta.jpg", "acervo": "Jardim Botânico do Rio de Janeiro", "coletor": "T. S. Pereira", "url": "https://www.gbif.org/occurrence/1423949913"};
+VIVAS["Hortelã-pimenta"]=[{"src": "fotos/viva-hortela-pimenta-parte.jpg", "tipo": "parte", "texto": "Folhas em pares, com dentes na borda e haste arroxeada. A receita usa a folha seca.", "autor": "elik03", "fonte": "iNaturalist", "url": "https://www.gbif.org/occurrence/5292009787", "lic": "CC BY 4.0", "licurl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"}, {"src": "fotos/viva-hortela-pimenta-planta.jpg", "tipo": "planta", "texto": "Flores lilases em espiga, na ponta da haste.", "autor": "elik03", "fonte": "iNaturalist", "url": "https://www.gbif.org/occurrence/5292009787", "lic": "CC BY 4.0", "licurl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"}];

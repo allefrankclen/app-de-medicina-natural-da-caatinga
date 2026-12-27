@@ -144,3 +144,4 @@ Object.assign(COMENTARIOS,{
 "relatos": []
 }
 });
+Object.assign(COMENTARIOS,{"Hortelã-pimenta": {"resumo": 1, "estudos": [["A diretriz americana de 2021 sugere hortelã-pimenta para aliviar os sintomas do intestino irritado, com evidência de baixa qualidade. Os dados são do óleo, não do chá.", "Colégio Americano de Gastroenterologia", "https://pubmed.ncbi.nlm.nih.gov/33315591/"], ["Em teste de laboratório, o chá de hortelã-pimenta teve pouco dos açúcares que fermentam e dão gases. O de camomila e o de erva-doce tiveram muito.", "Universidade Monash, Austrália", "https://www.monash.edu/medicine/ccs/gastroenterology/research/updates"]], "relatos": []}});
