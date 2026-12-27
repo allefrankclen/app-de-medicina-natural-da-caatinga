@@ -1,0 +1,14 @@
+// Sinais para reconhecer cada planta. "confunda" tem fonte. Cheiro e toque são conhecimento geral, a conferir por botânico.
+const TRACOS={
+'Aroeira-do-sertão':{toque:'Casca áspera, rachada em placas.',confunda:['Aroeira-brava ou bugreiro (Lithraea): pode causar alergia forte na pele. Na dúvida, não toque.','Embrapa','https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140708/1/Especies-Arboreas-Brasileiras-vol-2-Bugreiro.pdf']},
+'Alecrim-pimenta':{cheiro:'Forte, lembra orégano, ao amassar a folha.',toque:'Folha áspera.'},
+'Cumaru':{cheiro:'Doce, lembra baunilha.',toque:'A casca solta lâminas finas.',confunda:['Imburana-de-espinho (Commiphora leptophloeos): também solta a casca, mas tem espinhos e o tronco é verde por baixo.','Embrapa','https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/1103454']},
+'Babosa':{toque:'Folha grossa e cheia de água. Ao cortar, sai um líquido amarelo, que se descarta.',confunda:['Agave ou piteira (Agave americana): a folha é fibrosa por dentro, e a seiva pode irritar a pele. A babosa tem gel.','Gardening Know How','https://www.gardeningknowhow.com/ornamental/cacti-succulents/scgen/how-to-tell-agave-and-aloe-apart.htm']},
+'Gengibre':{cheiro:'Ardido e fresco.',toque:'Rizoma firme, com fibras por dentro.'},
+'Camomila':{cheiro:'Doce, agradável.',toque:'Corte a flor ao meio: o centro é oco.',confunda:['Macela-fétida (Anthemis cotula): cheira mal ao amassar, e as divisões da folha são mais largas.','Minnesota Wildflowers','https://www.minnesotawildflowers.info/flower/german-chamomile']},
+'Chambá':{cheiro:'Doce, mais forte depois de seca.',toque:'Folha lisa e macia.',confunda:['Anador (Justicia gendarussa): leva o mesmo nome popular, mas a forma da folha e a cor da nervura são outras.','Acta Amazonica','https://scielo.br/j/aa/a/cKsK3xZRZWgz8bxS9ycJc5f/abstract/?lang=en']},
+'Cajueiro':{toque:'Folha firme, como couro. Não toque no óleo da casca da castanha: ele queima.'},
+'Erva-cidreira de arbusto':{cheiro:'Lembra limão, ao amassar a folha.',toque:'Folha áspera e peluda.',confunda:['Outras plantas chamadas erva-cidreira, como a Melissa officinalis e o capim-limão, que é um capim.','UnB','https://repositorio.unb.br/bitstream/10482/46667/1/ARTIGO_AvaliacaoAgronomicaQuimica.pdf']},
+'Jucá (pau-ferro)':{toque:'Vagem dura, difícil de quebrar.'},
+'Barbatimão':{toque:'Casca grossa, com sulcos fundos.',confunda:['Falso barbatimão ou faveira (Dimorphandra mollis): é de outro gênero e tem taninos diferentes, mas leva o mesmo nome.','Revista Brasileira de Ciências Farmacêuticas','https://www.scielo.br/j/rbcf/a/rph5DRYK8GpQb9zzXsnySkz/?lang=pt']},
+'Guaco':{cheiro:'Doce, ao amassar a folha.',toque:'Folha lisa e brilhante, de 10 a 15 cm.',confunda:['Mikania glomerata, também chamada de guaco: a folha é quase tão larga quanto comprida, com pontas laterais bem visíveis.','Unimontes','https://www.editora.unimontes.br/wp-content/uploads/2024/12/Xarope-de-Guaco-2.pdf']}};

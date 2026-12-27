@@ -1,0 +1,406 @@
+{
+ "conferido": "2026-12-27",
+ "links_ok": 16,
+ "links": 60,
+ "nao_verificados": [
+  "acervodigital.ufpr.br",
+  "anais.eneds.org.br",
+  "clinicaltrials.gov",
+  "doaj.org",
+  "institutotear.org.br",
+  "ispn.org.br",
+  "link.springer.com",
+  "oasisbr.ibict.br",
+  "olemiss.edu",
+  "papjerimum.blogspot.com",
+  "periodicorease.pro.br",
+  "periodicos.ufc.br",
+  "periodicos.ufrb.edu.br",
+  "pharmacognosy.pharmacy.uic.edu",
+  "pmc.ncbi.nlm.nih.gov",
+  "pubmed.ncbi.nlm.nih.gov",
+  "repositorio.ucv.edu.pe",
+  "repositorio.ufc.br",
+  "repositorio.unb.br",
+  "scielo.br",
+  "www.alice.cnptia.embrapa.br",
+  "www.aspca.org",
+  "www.earthclinic.com",
+  "www.gardeningknowhow.com",
+  "www.minnesotawildflowers.info",
+  "www.mskcc.org",
+  "www.ncbi.nlm.nih.gov",
+  "www.nccih.nih.gov",
+  "www.peoplespharmacy.com",
+  "www.redalyc.org",
+  "www.researchgate.net",
+  "www.scielo.br",
+  "www.thieme-connect.de",
+  "www.ufpb.br",
+  "www.westernsydney.edu.au"
+ ],
+ "problemas": [],
+ "plantas": [
+  {
+   "nome": "Aroeira-do-sertão",
+   "especie": "Myracrodruon urundeuva",
+   "gbif": 3660652,
+   "aceito": "Myracrodruon urundeuva",
+   "situacao": "ACCEPTED",
+   "total": 3485,
+   "estados": [
+    [
+     "BA",
+     424
+    ],
+    [
+     "PE",
+     228
+    ],
+    [
+     "GO",
+     200
+    ],
+    [
+     "MG",
+     186
+    ],
+    [
+     "PB",
+     132
+    ]
+   ]
+  },
+  {
+   "nome": "Alecrim-pimenta",
+   "especie": "Lippia sidoides",
+   "gbif": 7297013,
+   "aceito": "Lippia origanoides",
+   "situacao": "SYNONYM",
+   "total": 319,
+   "estados": [
+    [
+     "MG",
+     36
+    ],
+    [
+     "BA",
+     19
+    ],
+    [
+     "DF",
+     15
+    ],
+    [
+     "SE",
+     14
+    ],
+    [
+     "PB",
+     6
+    ]
+   ]
+  },
+  {
+   "nome": "Cumaru",
+   "especie": "Amburana cearensis",
+   "gbif": 2945821,
+   "aceito": "Amburana cearensis",
+   "situacao": "ACCEPTED",
+   "total": 1552,
+   "estados": [
+    [
+     "BA",
+     251
+    ],
+    [
+     "PE",
+     105
+    ],
+    [
+     "CE",
+     102
+    ],
+    [
+     "PB",
+     83
+    ],
+    [
+     "RN",
+     83
+    ]
+   ]
+  },
+  {
+   "nome": "Babosa",
+   "especie": "Aloe vera",
+   "gbif": 2777724,
+   "aceito": "Aloe vera",
+   "situacao": "ACCEPTED",
+   "total": 323,
+   "estados": [
+    [
+     "BA",
+     37
+    ],
+    [
+     "PB",
+     20
+    ],
+    [
+     "SP",
+     14
+    ],
+    [
+     "MG",
+     12
+    ],
+    [
+     "PE",
+     12
+    ]
+   ]
+  },
+  {
+   "nome": "Gengibre",
+   "especie": "Zingiber officinale",
+   "gbif": 2757280,
+   "aceito": "Zingiber officinale",
+   "situacao": "ACCEPTED",
+   "total": 225,
+   "estados": [
+    [
+     "PA",
+     16
+    ],
+    [
+     "BA",
+     12
+    ],
+    [
+     "MG",
+     11
+    ],
+    [
+     "SP",
+     9
+    ],
+    [
+     "AM",
+     7
+    ]
+   ]
+  },
+  {
+   "nome": "Camomila",
+   "especie": "Matricaria chamomilla",
+   "gbif": 8370958,
+   "aceito": "Matricaria chamomilla",
+   "situacao": "ACCEPTED",
+   "total": 675,
+   "estados": [
+    [
+     "MT",
+     43
+    ],
+    [
+     "SC",
+     39
+    ],
+    [
+     "RS",
+     38
+    ],
+    [
+     "PR",
+     26
+    ],
+    [
+     "SP",
+     14
+    ]
+   ]
+  },
+  {
+   "nome": "Chambá",
+   "especie": "Justicia pectoralis",
+   "gbif": 3173087,
+   "aceito": "Dianthera pectoralis",
+   "situacao": "SYNONYM",
+   "total": 582,
+   "estados": [
+    [
+     "AM",
+     27
+    ],
+    [
+     "AP",
+     22
+    ],
+    [
+     "PA",
+     18
+    ],
+    [
+     "MT",
+     17
+    ],
+    [
+     "RR",
+     11
+    ]
+   ]
+  },
+  {
+   "nome": "Cajueiro",
+   "especie": "Anacardium occidentale",
+   "gbif": 5421368,
+   "aceito": "Anacardium occidentale",
+   "situacao": "ACCEPTED",
+   "total": 7456,
+   "estados": [
+    [
+     "GO",
+     582
+    ],
+    [
+     "BA",
+     511
+    ],
+    [
+     "MT",
+     291
+    ],
+    [
+     "SP",
+     282
+    ],
+    [
+     "TO",
+     279
+    ]
+   ]
+  },
+  {
+   "nome": "Erva-cidreira de arbusto",
+   "especie": "Lippia alba",
+   "gbif": 2925385,
+   "aceito": "Lippia alba",
+   "situacao": "ACCEPTED",
+   "total": 4296,
+   "estados": [
+    [
+     "SP",
+     240
+    ],
+    [
+     "BA",
+     217
+    ],
+    [
+     "SE",
+     199
+    ],
+    [
+     "PE",
+     174
+    ],
+    [
+     "MG",
+     151
+    ]
+   ]
+  },
+  {
+   "nome": "Jucá (pau-ferro)",
+   "especie": "Libidibia ferrea",
+   "gbif": 5832783,
+   "aceito": "Libidibia ferrea",
+   "situacao": "ACCEPTED",
+   "total": 4617,
+   "estados": [
+    [
+     "BA",
+     484
+    ],
+    [
+     "PE",
+     427
+    ],
+    [
+     "CE",
+     266
+    ],
+    [
+     "PB",
+     233
+    ],
+    [
+     "RN",
+     158
+    ]
+   ]
+  },
+  {
+   "nome": "Barbatimão",
+   "especie": "Stryphnodendron adstringens",
+   "gbif": 2951737,
+   "aceito": "Stryphnodendron adstringens",
+   "situacao": "ACCEPTED",
+   "total": 2711,
+   "estados": [
+    [
+     "DF",
+     309
+    ],
+    [
+     "MG",
+     296
+    ],
+    [
+     "SP",
+     240
+    ],
+    [
+     "GO",
+     138
+    ],
+    [
+     "BA",
+     103
+    ]
+   ]
+  },
+  {
+   "nome": "Guaco",
+   "especie": "Mikania laevigata",
+   "gbif": 5398847,
+   "aceito": "Mikania laevigata",
+   "situacao": "ACCEPTED",
+   "total": 1005,
+   "estados": [
+    [
+     "DF",
+     84
+    ],
+    [
+     "SP",
+     64
+    ],
+    [
+     "SC",
+     55
+    ],
+    [
+     "RS",
+     41
+    ],
+    [
+     "PR",
+     27
+    ]
+   ]
+  }
+ ],
+ "fotos": 32
+}

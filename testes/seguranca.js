@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch({args:['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--allow-file-access-from-files']}),U='file://'+require('path').join(__dirname,'../index.html'),ok=(n,v)=>console.log(v?'ok   ':'FALHA',n);
+const c=await b.newContext({viewport:{width:390,height:844}}),p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>console.log('ERR',e.stack.slice(0,300)));
+await p.goto(U);await p.click('[data-m=planta]');
+for(const [q,s,quer] of [['Gestante','guaco',false],['Mulher','guaco',true],['Adolescente','babosa',false],['Mulher','cumaru',false]]){await p.click(`[data-p="${q}"]`);await p.click(`[data-abre=${s}]`);await p.click('[data-tres]');await p.waitForSelector('#m-vistas button');const n=await p.locator('#m-vistas button:text-matches("^Onde c")').count();ok(`3D ${q} ${s} corte=${quer}`,!!n===quer&&(quer||!(await p.locator('.mk').count())));await p.click('#m-x');await p.click('#f-x');await p.waitForTimeout(150)}
+const hoje=new Date().toISOString().slice(0,10);await p.click('[data-p="Mulher"]');
+await p.evaluate(h=>{localStorage.itens=JSON.stringify({t1:{tipo:'trat',planta:'Guaco',receita:'Cozimento para tosse com catarro',dose:'DOSEX',inicio:h,dias:3,horas:['08:00'],feitas:{}}})},hoje);
+await p.addInitScript(()=>{if(localStorage.off)return;window.claude={use:async n=>n==='db'?{collection:()=>({onSnapshot(){}}),doc:()=>({onSnapshot(f){window.__f=d=>f({exists:true,data:()=>d})}})}:null}});
+await p.goto(U+'#');await p.reload();await p.waitForTimeout(300);await p.click('[data-abre=camomila]');await p.locator('#f-corpo summary').first().click();await p.locator('[data-lem]:visible').first().click();
+await p.evaluate(()=>__f({fora:{guaco:{estado:'suspensa',motivo:'<b>M1</b>'},camomila:{estado:'suspensa',motivo:'M2'},babosa:{estado:'removida',motivo:'M3'}}}));await p.waitForTimeout(150);ok('suspender fecha a janela do lembrete',!(await p.evaluate(()=>dl.open)));
+await p.evaluate(()=>localStorage.off=1);await p.goto(U+'#planta/guaco');await p.reload();await p.waitForTimeout(300);const t=await p.textContent('#f-corpo');ok('suspensão vale ao reabrir sem conexão',/Suspensa/.test(t)&&t.includes('<b>M1</b>')&&!(await p.locator('#f-corpo .guia,#f-corpo [data-lem]').count()));await p.click('#f-x');await p.waitForTimeout(150);
+await p.click('nav [data-t=horarios]');const l=await p.textContent('#trats');ok('lembrete manda parar e esconde dose',/Pare o uso/.test(l)&&!/DOSEX/.test(l));
+await p.goto(U+'#planta/babosa');await p.reload();await p.waitForTimeout(200);ok('removida explica o motivo',/saiu do guia. M3/.test(await p.textContent('#note')));
+await p.click('nav [data-t=horta]');ok('horta esconde removida',await p.locator('.vaso').count()===3);
+await p.goto(U+'#planta/%E0%A4%A');await p.reload();await p.waitForTimeout(200);ok('link quebrado não derruba',await p.locator('article').count()>0);await b.close()})()

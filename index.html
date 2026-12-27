@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Plantas da caatinga</title>
+<meta name="claude:search" content="Guia familiar de plantas medicinais em português, com foco na caatinga. A pessoa escolhe para quem é o preparo, busca uma planta e vê fotos da parte usada e da planta viva, exemplar de herbário, modelo 3D que gira com pontos para tocar e marcas de onde cortar ou colher, estados onde foi registrada, preparo, dose, alertas, estudos, relatos populares e fontes, mostra uma horta mínima para casa com cuidados simples, cria lembretes de horário e anota o uso em um diário. Plantas sem dose oficial aparecem sem receita. Visual verde e amarelo com mandacaru ilustrado.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10201a);--ink:light-dark(#14261d,#eef5ea);--soft:light-dark(#e6f0d8,#1c352a);--main:light-dark(#17603f,#8fd3a4);--on:light-dark(#fff,#10201a);--red:light-dark(#b3123f,#ff9db4);--line:light-dark(#b9cba8,#3d5a4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+header{background:#ffd23f;color:#14261d;position:relative;overflow:hidden}
+header div{padding:32px max(5vw,16px);max-width:1240px;margin:auto;min-height:270px;position:relative}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.05;margin:0 0 12px;max-width:9em;font-weight:800}
+header p{max-width:min(17em,50%);margin:0;font-weight:500}
+header svg{position:absolute;right:0;bottom:0;height:84%;width:44%;overflow:visible}header h1,header p{position:relative;z-index:1}
+main,footer,#centros{max-width:1240px;margin:auto;padding:24px max(5vw,16px)}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px}h3{font-size:17px;margin:18px 0 4px}p{margin:0 0 10px;max-width:70ch}
+label,legend{font-weight:500}fieldset{border:0;padding:0;margin:0 0 18px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+button,input{font:inherit;min-height:44px;border-radius:22px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--main);color:var(--on);border-color:var(--main)}
+input{width:100%;margin:6px 0 22px}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#list{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:start}
+article button{display:flex;flex-direction:column;width:100%;height:100%;padding:0 0 14px;text-align:left;border:0;border-radius:18px;background:var(--soft);overflow:hidden}article button>:not(img){padding:0 14px}article strong{font-size:18px;line-height:1.2;margin:12px 0 4px;overflow-wrap:anywhere}article span{font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}article em{font-style:normal;font-weight:700;font-size:15px;line-height:1.3;color:var(--main);margin-top:auto;padding-top:8px!important}article em.stop{color:var(--red)}@media(hover:hover){article button:hover strong{text-decoration:underline}}.state{font-weight:700;color:var(--main)}.wait,.stop{color:var(--red);font-weight:700}
+summary{min-height:44px;padding:10px 0;cursor:pointer;font-weight:700}ul,ol{margin:0 0 10px;padding-left:1.3em}a{color:var(--main)}
+#cen{list-style:none;padding:0;display:grid;gap:18px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}#cen a{font-weight:700}.pop{border:1.5px dashed var(--line);border-radius:12px;padding:0 14px;margin:8px 0 14px}.pop small{font-size:14px;display:block;margin-bottom:6px}
+footer{border-top:1.5px solid var(--line);margin-top:16px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);max-width:1240px;margin:auto}nav button{flex:none}
+.rev{background:var(--soft);border-radius:12px;padding:12px 16px}select,textarea{font:inherit;width:100%;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px;margin:6px 0 14px}
+dialog{background:var(--bg);color:var(--ink);border:0;border-radius:18px;padding:22px;width:min(94vw,440px)}dialog::backdrop{background:#000a}.go{background:var(--main);color:var(--on)}
+[hidden]{display:none!important}.box{background:var(--soft);border-radius:18px;padding:18px;margin:0 0 14px}.box a{display:inline-block;padding:10px 12px 10px 0}.form{max-width:560px}#aviso{position:sticky;top:0;z-index:5;background:#d81e5b;color:#fff;padding:12px max(5vw,16px);font-weight:700}#aviso button{margin-left:8px}
+article img,.id img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff}.id img{border-radius:14px;margin-bottom:4px}img.seco{object-position:35% 30%}.id{margin-bottom:18px}.cap{margin-top:10px}.cap p{margin-bottom:4px}.id .go{margin-top:8px;width:100%}#m3{width:min(96vw,760px);max-height:96dvh;padding:16px}#m-cv{display:block;width:100%;height:min(52dvh,520px);background:radial-gradient(circle at 50% 38%,#f7faee,#cfdfb8);border-radius:14px;touch-action:none;cursor:grab}#m-txt{min-height:3.1em;margin:10px 0 4px}#m3 small{display:block;font-size:14px;margin:12px 0}.cred{font-size:13px}
+
+#list{grid-template-columns:repeat(auto-fill,minmax(min(46%,210px),1fr));align-items:stretch}
+#sinc{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}#sinc::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--line);flex:none}#sinc.ok::before{background:var(--main)}#sinc.off::before{background:var(--red)}
+.alerta{background:#d81e5b;color:#fff;border-radius:12px;padding:12px 16px;font-weight:500}.alertas{background:light-dark(#fdeaf0,#3a1a26);border-radius:14px;padding:2px 16px 8px;margin:14px 0}.alertas h3{color:var(--red);margin-top:12px}
+#ficha,#m3{overscroll-behavior:contain}#ficha{width:min(100vw,1040px);max-width:none;max-height:94dvh;padding:0}.topo{position:sticky;top:0;z-index:3;display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--bg);padding:14px 20px 10px;border-bottom:1.5px solid var(--line)}.topo h2{margin:0;overflow-wrap:anywhere}.topo button{flex:none}
+#f-corpo{padding:18px 20px calc(24px + env(safe-area-inset-bottom,0px));display:grid;gap:8px 32px;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0 0 10px}dt{font-weight:700}dd{margin:0}dt.stop{color:var(--red)}
+.uf{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-size:15px;margin-bottom:8px}.uf b{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--main) var(--w),var(--soft) 0)}.uf em{font-style:normal;font-variant-numeric:tabular-nums}
+.guia{border:1.5px solid var(--line);border-radius:14px;padding:2px 16px 12px;margin:14px 0}.guia h3{margin-top:12px}.guia ol{list-style:none;padding:0;display:grid;gap:10px}.guia li{display:flex;gap:10px}.guia li>b,.mk b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#14261d;color:#fff;border:2px dashed #fff;font-size:15px;line-height:1}.guia .use>b,.mk.use b{background:#ffd23f;color:#14261d;border:2px solid #14261d}.guia .nao>b,.mk.nao b{background:#d81e5b;border:2px solid #fff;border-radius:7px}.guia strong{display:block}
+.mk{position:absolute;left:0;top:0;width:0;height:0;color:#14261d}.mk b{position:absolute;left:-14px;top:-14px;box-shadow:0 1px 4px #0007}.mk span{position:absolute;left:18px;top:-13px;white-space:nowrap;font-size:14px;line-height:26px;font-weight:500;background:#fffffff2;border-radius:13px;padding:0 10px}.mk.esq span{left:auto;right:18px}.mk.mudo span{display:none}
+#h-plantas{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));align-items:start}.vaso{display:grid;grid-template-columns:112px 1fr;gap:0 16px;background:var(--soft);border-radius:18px;padding:14px}.vaso>img{width:112px;height:112px;object-fit:cover;border-radius:12px}.vaso>div{display:contents}.vaso h3{margin:0;grid-column:2}.vaso>div>*{grid-column:1/-1}.vaso>div>h3,.vaso>div>i,.vaso>div>p{grid-column:2}.vaso p{margin:6px 0 0}.vaso>img{grid-row:1/span 4}#h-rotina{display:grid;gap:4px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}#h-fora{max-width:760px}#t-horta h2:not(:first-child){margin-top:32px}@media(max-width:700px){.vaso dl{grid-template-columns:1fr;gap:0}.vaso dd{margin-bottom:10px}}
+.palco{position:relative;margin-top:8px}#m-pts{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:14px}
+.pt{position:absolute;left:0;top:0;min-height:0;padding:0;border:0;background:none;width:0;height:0;overflow:visible;color:#14261d!important}.pt i{position:absolute;left:-22px;top:-22px;width:44px;height:44px;pointer-events:auto;cursor:pointer}.pt i::after{content:"";position:absolute;inset:13px;border-radius:50%;background:#fff;border:4px solid #d81e5b;box-shadow:0 1px 4px #0006}.pt.on i::after{background:#ffd23f;inset:11px}.pt span{position:absolute;left:14px;top:-14px;white-space:nowrap;font-size:14px;line-height:28px;font-weight:500;background:#fffffff0;border-radius:14px;padding:0 10px;pointer-events:auto;cursor:pointer}.pt.esq span{left:auto;right:14px}.pt.mudo span{display:none}.pt:focus-visible{outline:0}.pt:focus-visible i::after{outline:3px solid #14261d;outline-offset:2px}
+.lado{position:absolute;right:8px;bottom:8px;display:grid;gap:6px}.lado button{width:44px;padding:0;background:#fffffff0;color:#14261d;border:0;font-size:22px;line-height:1}
+#m-img{position:absolute;left:8px;bottom:8px;width:42%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:3px solid #fff}
+nav svg{display:none}button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:#17603f33}h1,h2,h3{text-wrap:balance}html{scroll-padding:16px 0 90px}
+@media(max-width:700px){
+header div{min-height:0;padding-block:22px 26px}header p{max-width:55%}header svg{width:38%}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+nav{position:fixed;inset:auto 0 0;z-index:6;gap:0;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1.5px solid var(--line)}nav button{flex:1;display:grid;justify-items:center;gap:2px;border:0;border-radius:14px;padding:6px 2px;font-size:14px;line-height:1.2;font-weight:500}nav button[aria-pressed=true]{background:var(--soft);color:var(--main)}nav svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#who,#modo,#filtro,#m-vistas{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1*max(5vw,16px));padding:2px max(5vw,16px) 6px;scrollbar-width:none}#who button,#modo button,#filtro button,#m-vistas button{flex:none}#m-vistas{margin-inline:-16px;padding-inline:16px}
+#ficha{width:100vw;height:100dvh;max-height:none;margin:0;border-radius:0}#f-corpo{grid-template-columns:minmax(0,1fr)}.fcol{display:contents}.fcol:first-child>section{order:1}
+#m3{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0;padding:0 16px calc(20px + env(safe-area-inset-bottom,0px))}#m3 .topo{margin-inline:-16px;padding-inline:16px}}
+</style></head><body>
+<header><div><h1>Plantas da caatinga</h1><p>Como preparar, quanto usar e quando não usar.</p></div>
+<svg viewBox="0 0 300 300" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><circle cx="190" cy="95" r="62" fill="#f26a2e"/><path d="M-2000 262Q0 205 300 235H900V300H-2000Z" fill="#c9882b"/><g fill="none" stroke-linecap="round"><g stroke="#17603f" stroke-width="34"><path d="M170 285V95M170 215H112Q95 215 95 195V150M170 185H222Q240 185 240 165V120"/></g><g stroke="#2f8a5b" stroke-width="7"><path d="M162 280V95M87 195V150M232 165V120"/></g></g><g fill="#d81e5b"><circle cx="170" cy="76" r="12"/><circle cx="95" cy="131" r="10"/><circle cx="240" cy="101" r="10"/></g><path d="M-2000 282Q0 255 300 272H900V300H-2000Z" fill="#8a4b1c"/></svg></header>
+<div id="aviso" role="alert" hidden></div>
+<nav aria-label="Partes do app"><button type="button" data-t="receitas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V10M12 14C6 14 4 10 4 5c5 0 8 3 8 8M12 12c0-4 3-7 8-7 0 5-2 9-8 9"/></svg>Receitas</button><button type="button" data-t="horta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13h14l-2 8H7zM12 13V7M12 9c-4 0-5-2-5-5 3 0 5 1 5 5M12 8c0-3 2-5 5-5 0 4-2 5-5 5"/></svg>Horta</button><button type="button" data-t="horarios"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horários</button><button type="button" data-t="diario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/></svg>Diário</button></nav>
+<main>
+<div id="sinc" role="status"><span></span><button type="button" id="tentar" hidden>Tentar de novo</button></div>
+<div id="t-receitas"><div id="geral"></div>
+<p class="rev">Conteúdo em revisão. As doses vêm do formulário da Anvisa, mas um farmacêutico ainda não conferiu este app.</p>
+<fieldset><legend>Para quem é o preparo?</legend><div class="opts" id="who"></div></fieldset>
+<fieldset><legend>Como quer procurar?</legend><div class="opts" id="modo"></div></fieldset>
+<fieldset id="fs"><legend id="fl"></legend><div class="opts" id="filtro"></div></fieldset>
+<label for="q">Buscar planta, parte ou uso</label><input id="q" type="search" placeholder="Ex.: camomila, casca, garganta…" autocomplete="off">
+<p id="sinal" class="stop"></p><p id="note" role="status"></p><section id="list" aria-label="Plantas"></section>
+</div>
+<div id="t-horta" hidden><h2>Horta mínima para toda casa</h2><p>Poucos vasos, plantas úteis e cuidado simples. <b id="h-conta"></b></p>
+<p class="rev" id="h-aviso"></p><div id="h-plantas"></div>
+<h2>Como montar</h2><ol id="h-montar"></ol>
+<h2>Cuidados para manter</h2><div id="h-rotina"></div>
+<section class="alertas"><h3>Evite</h3><ul id="h-nunca"></ul></section>
+<h2>O que deixar fora da horta mínima</h2><dl id="h-fora"></dl><p class="cred" id="h-fontes"></p></div>
+<div id="t-horarios" hidden><h2>Meus horários</h2><p>Crie um lembrete dentro de uma receita. Para o celular avisar com o app fechado, coloque o lembrete no calendário.</p><div id="trats"></div></div>
+<div id="t-diario" hidden><h2>Diário de uso</h2><p id="priv"></p>
+<form id="fd" class="form"><label for="d-planta">Planta</label><select id="d-planta"></select><label for="d-quem">Quem usou</label><input id="d-quem" maxlength="60" placeholder="Ex.: eu, minha mãe"><label for="d-qtd">Quanto usou</label><input id="d-qtd" maxlength="80" placeholder="Ex.: 1 xícara"><label for="d-res">Como ficou</label><select id="d-res"><option>Ainda não sei</option><option>Melhorou</option><option>Ficou igual</option><option>Piorou</option><option>Reação ruim</option></select><label for="d-txt">O que sentiu</label><textarea id="d-txt" rows="3" maxlength="600"></textarea><button class="go">Salvar no diário</button></form>
+<p id="d-msg" role="status"></p><div id="diarios"></div></div>
+</main>
+<section id="centros"><p id="conf"></p><h2>Centros de pesquisa consultados</h2><ul id="cen"></ul></section>
+<footer><h2>Antes de usar qualquer planta</h2>
+<ul><li>Nunca dê mel a menores de 1 ano, nem em lambedor: há risco de botulismo.</li><li>A foto e o modelo 3D ajudam, mas não bastam para identificar a planta. Peça ajuda a quem conhece.</li><li>Confirme a espécie: nomes populares se repetem em plantas diferentes.</li><li>Quem toma remédio de uso contínuo ou tem doença crônica deve falar antes com médico ou farmacêutico.</li><li>Pare o uso se houver coceira, inchaço, vômito ou piora.</li><li>Falta de ar, inchaço no rosto ou desmaio: ligue 192 (SAMU).</li></ul>
+<p>Este guia não substitui consulta nem tratamento prescrito.</p></footer>
+<script src="plantas.js"></script>
+<script src="fotos.js"></script>
+<script src="comentarios.js"></script>
+<script src="tracos.js"></script>
+<script src="horta.js"></script>
+<script src="corte.js"></script>
+<script src="catalogo.js"></script>
+<script src="dados.js"></script>
+<dialog id="ficha" aria-labelledby="f-tit"><div class="topo"><div><h2 id="f-tit"></h2><i id="f-esp" translate="no"></i></div><button type="button" id="f-x">Fechar</button></div><div id="f-corpo"></div></dialog>
+<dialog id="dl"><form id="fl2"><h2 id="l-tit"></h2><p id="l-info"></p><label for="l-ini">Começa em</label><input id="l-ini" type="date" required><label for="l-dias">Por quantos dias</label><input id="l-dias" type="number" inputmode="numeric" min="1" required><label for="l-vezes">Vezes ao dia</label><select id="l-vezes"></select><div id="l-horas"></div><div class="opts"><button class="go">Criar lembrete</button><button type="button" id="l-x">Cancelar</button></div></form></dialog>
+<dialog id="m3" aria-labelledby="m-tit"><div class="topo"><div><h2 id="m-tit"></h2><span id="m-parte"></span></div><button type="button" id="m-x">Fechar</button></div><div class="palco"><canvas id="m-cv" tabindex="0" role="img"></canvas><div id="m-pts"></div><img id="m-img" hidden alt=""><div class="lado"><button type="button" data-gira=".5" aria-label="Girar">↻</button><button type="button" data-zoom=".8" aria-label="Aproximar">+</button><button type="button" data-zoom="1.25" aria-label="Afastar">−</button></div></div><p id="m-txt" role="status"></p><div class="opts" id="m-vistas"></div><div id="m-corte"></div><div class="opts"><button type="button" id="m-dest" aria-pressed="false">Só a parte usada</button><button type="button" id="m-seca" aria-pressed="false">Ver seca</button><button type="button" id="m-foto" aria-pressed="false">Comparar com a foto</button></div><div id="m-sinais"></div><small>Modelo ilustrativo, feito por computador e fora de escala. As cores são aproximadas. Serve para aprender os sinais da planta, não para confirmar a espécie.</small></dialog>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
