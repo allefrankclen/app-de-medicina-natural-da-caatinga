@@ -1,7 +1,7 @@
 {
  "conferido": "2026-12-27",
- "links_ok": 17,
- "links": 63,
+ "links_ok": 20,
+ "links": 64,
  "nao_verificados": [
   "acervodigital.ufpr.br",
   "anais.eneds.org.br",
@@ -18,7 +18,6 @@
   "periodicos.ufrb.edu.br",
   "pharmacognosy.pharmacy.uic.edu",
   "pmc.ncbi.nlm.nih.gov",
-  "pubmed.ncbi.nlm.nih.gov",
   "repositorio.ucv.edu.pe",
   "repositorio.ufc.br",
   "repositorio.unb.br",
@@ -28,7 +27,6 @@
   "www.earthclinic.com",
   "www.gardeningknowhow.com",
   "www.minnesotawildflowers.info",
-  "www.monash.edu",
   "www.mskcc.org",
   "www.ncbi.nlm.nih.gov",
   "www.nccih.nih.gov",
@@ -40,7 +38,9 @@
   "www.ufpb.br",
   "www.westernsydney.edu.au"
  ],
- "problemas": [],
+ "problemas": [
+  "link com erro 403: https://www.monash.edu/medicine/ccs/gastroenterology/research/updates"
+ ],
  "plantas": [
   {
    "nome": "Aroeira-do-sertão",
@@ -219,6 +219,36 @@
     [
      "SP",
      14
+    ]
+   ]
+  },
+  {
+   "nome": "Espinheira-santa",
+   "especie": "Monteverdia ilicifolia",
+   "gbif": 9798870,
+   "aceito": "Monteverdia ilicifolia",
+   "situacao": "ACCEPTED",
+   "total": 2389,
+   "estados": [
+    [
+     "RS",
+     398
+    ],
+    [
+     "PR",
+     201
+    ],
+    [
+     "SC",
+     123
+    ],
+    [
+     "MS",
+     89
+    ],
+    [
+     "SP",
+     39
     ]
    ]
   },
@@ -433,5 +463,5 @@
    ]
   }
  ],
- "fotos": 35
+ "fotos": 36
 }

@@ -28,7 +28,7 @@ summary{min-height:44px;padding:10px 0;cursor:pointer;font-weight:700}ul,ol{marg
 footer{border-top:1.5px solid var(--line);margin-top:16px}
 nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);max-width:1240px;margin:auto}nav button{flex:none}
 .rev{background:var(--soft);border-radius:12px;padding:12px 16px}select,textarea{font:inherit;width:100%;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px;margin:6px 0 14px}
-dialog{background:var(--bg);color:var(--ink);border:0;border-radius:18px;padding:22px;width:min(94vw,440px)}dialog::backdrop{background:#000a}.go{background:var(--main);color:var(--on)}
+dialog{background:var(--bg);color:var(--ink);border:0;border-radius:18px;padding:22px;width:min(94vw,440px)}dialog::backdrop{background:#000a}.go{background:var(--main);color:var(--on)}.lk{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--main);border-radius:22px;text-decoration:none;font-weight:500}
 [hidden]{display:none!important}.box{background:var(--soft);border-radius:18px;padding:18px;margin:0 0 14px}.box a{display:inline-block;padding:10px 12px 10px 0}.form{max-width:560px}#aviso{position:sticky;top:0;z-index:5;background:#d81e5b;color:#fff;padding:12px max(5vw,16px);font-weight:700}#aviso button{margin-left:8px}
 article img,.id img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff}.id img{border-radius:14px;margin-bottom:4px}img.seco{object-position:35% 30%}.id{margin-bottom:18px}.cap{margin-top:10px}.cap p{margin-bottom:4px}.id .go{margin-top:8px;width:100%}#m3{width:min(96vw,760px);max-height:96dvh;padding:16px}#m-cv{display:block;width:100%;height:min(52dvh,520px);background:radial-gradient(circle at 50% 38%,#f7faee,#cfdfb8);border-radius:14px;touch-action:none;cursor:grab}#m-txt{min-height:3.1em;margin:10px 0 4px}#m3 small{display:block;font-size:14px;margin:12px 0}.cred{font-size:13px}
 
@@ -64,6 +64,7 @@ nav{position:fixed;inset:auto 0 0;z-index:6;gap:0;padding:6px 8px calc(6px + env
 <div id="t-receitas"><div id="geral"></div>
 <p class="rev">Conteúdo em revisão. As doses vêm do formulário da Anvisa, mas um farmacêutico ainda não conferiu este app.</p>
 <fieldset><legend>Para quem é o preparo?</legend><div class="opts" id="who"></div></fieldset>
+<fieldset><legend>Tem refluxo ou azia frequente?</legend><div class="opts"><button type="button" id="rfx" aria-pressed="false" aria-describedby="rfx-txt">Tenho refluxo</button></div><p id="rfx-txt"></p></fieldset>
 <fieldset><legend>Como quer procurar?</legend><div class="opts" id="modo"></div></fieldset>
 <fieldset id="fs"><legend id="fl"></legend><div class="opts" id="filtro"></div></fieldset>
 <label for="q">Buscar planta, parte ou uso</label><input id="q" type="search" placeholder="Ex.: camomila, casca, garganta…" autocomplete="off">
@@ -90,6 +91,7 @@ nav{position:fixed;inset:auto 0 0;z-index:6;gap:0;padding:6px 8px calc(6px + env
 <script src="tracos.js"></script>
 <script src="horta.js"></script>
 <script src="corte.js"></script>
+<script src="compra.js"></script>
 <script src="catalogo.js"></script>
 <script src="dados.js"></script>
 <dialog id="ficha" aria-labelledby="f-tit"><div class="topo"><div><h2 id="f-tit"></h2><i id="f-esp" translate="no"></i></div><button type="button" id="f-x">Fechar</button></div><div id="f-corpo"></div></dialog>

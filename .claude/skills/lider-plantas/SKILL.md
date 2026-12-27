@@ -14,6 +14,7 @@ Quem lidera é o Claude da conversa. Quem decide é a pessoa dona do projeto. Os
 | Espécie, foto, parecidas | `botanico` | Sim |
 | Onde cortar, coleta permitida | `coleta` | Sim |
 | Horta de casa, cultivo | `hortelao` | Não |
+| Onde comprar, dica de compra | `comprador` | Não |
 | Teste do app | `testador` | Sim |
 | Evidência e candidatas | `pesquisador` | Não |
 | Tela e celular | `designer-celular` | Não |
@@ -31,7 +32,7 @@ Entra se passar em todos:
 6. O risco cabe em alertas que uma pessoa comum entende.
 
 ## Incluir
-`propor` no catálogo → `pesquisador` → decisão da pessoa → dados, corte e fotos → `modelador-3d` → `farmaceutico`, `botanico` e `coleta` → `testador` → atualizar o app.
+`propor` no catálogo → `pesquisador` → decisão da pessoa → dados, corte e fotos → `modelador-3d` → `farmaceutico`, `botanico`, `coleta` e `comprador` → `testador` → atualizar o app.
 
 ## Tirar
 - **Suspender:** dúvida de segurança. Faça na hora e avise a pessoa. O item fica visível, sem receita, com o motivo. Quem tem lembrete recebe "Pare o uso".
